@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 /* The Bluetooth page against a stand-in BlueZ on a private bus that plays the system bus */
@@ -314,7 +314,7 @@ void test_connect_and_forget () {
     wait_for (() => shows (headset, "Not Connected"));
 
     failing["Connect"] = true;
-    Test.expect_message ("com.oculusdesktop.settings.bluetooth", LogLevelFlags.LEVEL_CRITICAL, "*It did not work*");
+    Test.expect_message ("org.orbylis.settings.bluetooth", LogLevelFlags.LEVEL_CRITICAL, "*It did not work*");
     button (headset, "Connect").clicked ();
     wait_for (() => shows (headset, "Unable to Connect"));
     Test.assert_expected_messages ();

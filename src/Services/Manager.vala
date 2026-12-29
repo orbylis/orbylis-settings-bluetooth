@@ -26,8 +26,8 @@ public interface Bluetooth.Services.AgentManager : Object {
 }
 
 public class Bluetooth.Services.ObjectManager : Object {
-    private const string DAEMON_SCHEMA = "io.elementary.desktop.bluetooth";
-    private const string PANEL_SCHEMA = "io.elementary.desktop.wingpanel.bluetooth";
+    private const string DAEMON_SCHEMA = "org.orbylis.desktop.bluetooth";
+    private const string PANEL_SCHEMA = "org.orbylis.desktop.wingpanel.bluetooth";
     public signal void adapter_added (Bluetooth.Services.Adapter adapter);
     public signal void adapter_removed (Bluetooth.Services.Adapter adapter);
     public signal void device_added (Bluetooth.Services.Device device);

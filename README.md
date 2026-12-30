@@ -10,7 +10,7 @@ You'll need the following dependencies:
 * libadwaita-1-dev >=1.4.0
 * libgranite-7-dev >=7.4.0
 * libgtk-4-dev
-* libswitchboard-3-dev
+* liborbylissettings-dev
 * meson
 * valac
 

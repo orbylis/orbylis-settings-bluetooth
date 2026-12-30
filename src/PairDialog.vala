@@ -108,7 +108,7 @@ public class PairDialog : Granite.MessageDialog {
                 secondary_text = _("Make sure the code displayed on “%s” matches the one below.").printf (device_name);
 
                 var confirm_button = add_button (_("Pair"), Gtk.ResponseType.ACCEPT);
-                confirm_button.get_style_context ().add_class (Granite.STYLE_CLASS_SUGGESTED_ACTION);
+                confirm_button.get_style_context ().add_class ("suggested-action");
                 break;
             case AuthType.DISPLAY_PASSKEY:
             case AuthType.DISPLAY_PIN_CODE:
@@ -120,13 +120,13 @@ public class PairDialog : Granite.MessageDialog {
                 secondary_text = _("“%s” would like to pair with this device.").printf (device_name);
 
                 var confirm_button = add_button (_("Pair"), Gtk.ResponseType.ACCEPT);
-                confirm_button.get_style_context ().add_class (Granite.STYLE_CLASS_SUGGESTED_ACTION);
+                confirm_button.get_style_context ().add_class ("suggested-action");
                 break;
         }
 
         if (passkey != null && passkey != "") {
             var passkey_label = new Gtk.Label (passkey);
-            passkey_label.get_style_context ().add_class (Granite.STYLE_CLASS_H1_LABEL);
+            passkey_label.get_style_context ().add_class ("title-1");
 
             custom_bin.append (passkey_label);
         }

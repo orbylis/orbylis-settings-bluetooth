@@ -55,9 +55,9 @@ public class Bluetooth.MainView : Switchboard.SettingsPage {
             overflow = HIDDEN,
             selection_mode = BROWSE
         };
-        paired_list.add_css_class (Granite.STYLE_CLASS_RICH_LIST);
-        paired_list.add_css_class (Granite.STYLE_CLASS_CARD);
-        paired_list.add_css_class (Granite.STYLE_CLASS_ROUNDED);
+        paired_list.add_css_class ("rich-list");
+        paired_list.add_css_class ("card");
+        paired_list.add_css_class ("rounded");
         paired_list.bind_model (paired_model, create_widget_func);
         paired_list.set_placeholder (paired_placeholder);
 
@@ -70,9 +70,9 @@ public class Bluetooth.MainView : Switchboard.SettingsPage {
             overflow = HIDDEN,
             selection_mode = BROWSE
         };
-        list_box.add_css_class (Granite.STYLE_CLASS_RICH_LIST);
-        list_box.add_css_class (Granite.STYLE_CLASS_CARD);
-        list_box.add_css_class (Granite.STYLE_CLASS_ROUNDED);
+        list_box.add_css_class ("rich-list");
+        list_box.add_css_class ("card");
+        list_box.add_css_class ("rounded");
         list_box.bind_model (nearby_model, create_widget_func);
         list_box.set_placeholder (empty_alert);
 

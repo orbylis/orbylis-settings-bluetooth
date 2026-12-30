@@ -86,7 +86,7 @@ public class Bluetooth.DeviceRow : Gtk.ListBoxRow {
             ellipsize = END,
             xalign = 0
         };
-        state_label.add_css_class (Granite.STYLE_CLASS_SMALL_LABEL);
+        state_label.add_css_class ("small-label");
 
         var overlay = new Gtk.Overlay () {
             child = image,
